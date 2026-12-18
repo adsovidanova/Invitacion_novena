@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#154e45" />
+    <meta
+      name="description"
+      content="Te invitamos a compartir con nosotros el séptimo día de la Novena de Navidad en IPS Vidanova."
+    />
+    <title>Novena de Navidad · IPS Vidanova</title>
+    <style>
+      :root {
+        --green: #164f45;
+        --deep: #103c35;
+        --red: #a8453c;
+        --gold: #d6ae68;
+        --cream: #fffaf0;
+        --ink: #26352e;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: radial-gradient(
+          ellipse at 50% 0%,
+          #376c5b 0,
+          #183f39 52%,
+          #102f2e 100%
+        );
+        color: var(--ink);
+        font-family: Georgia, "Times New Roman", serif;
+        display: grid;
+        place-items: center;
+        padding: 28px 16px;
+        overflow-x: hidden;
+      }
+      .card {
+        position: relative;
+        width: min(100%, 600px);
+        padding: 48px 38px 40px;
+        background: var(--cream);
+        text-align: center;
+        border: 1px solid #e7d7b8;
+        box-shadow: 0 24px 70px #061d1b88;
+        overflow: hidden;
+        z-index: 1;
+      }
+      .card:before,
+      .card:after {
+        content: "✦";
+        position: absolute;
+        color: #d9bd85;
+        font-size: 22px;
+        top: 18px;
+      }
+      .card:before {
+        left: 20px;
+      }
+      .card:after {
+        right: 20px;
+      }
+      .garland {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 12px;
+        background: repeating-linear-gradient(
+          110deg,
+          #a8453c 0 12px,
+          #d6ae68 12px 24px,
+          #164f45 24px 36px
+        );
+      }
+      .eyebrow {
+        margin: 14px 0 12px;
+        color: var(--red);
+        font:
+          700 12px/1.4 Arial,
+          sans-serif;
+        letter-spacing: 0.23em;
+        text-transform: uppercase;
+      }
+      .logo {
+        display: block;
+        width: min(100%, 300px);
+        height: auto;
+        margin: 0 auto 12px;
+        -webkit-mask-image: radial-gradient(
+          ellipse 68% 62% at center,
+          #000 72%,
+          transparent 100%
+        );
+        mask-image: radial-gradient(
+          ellipse 68% 62% at center,
+          #000 72%,
+          transparent 100%
+        );
+      }
+      h1 {
+        margin: 0;
+        color: var(--green);
+        font-size: clamp(42px, 10vw, 64px);
+        font-weight: 500;
+        line-height: 1.03;
+      }
+      .subtitle {
+        margin: 10px 0 24px;
+        color: #a8453c;
+        font-size: 22px;
+        font-style: italic;
+      }
+      .star {
+        font-size: 36px;
+        color: var(--gold);
+        margin: 4px 0 8px;
+      }
+      .message {
+        max-width: 430px;
+        margin: 0 auto 24px;
+        font-size: 18px;
+        line-height: 1.65;
+      }
+      .day {
+        display: inline-block;
+        margin: 2px auto 22px;
+        padding: 11px 24px;
+        border-top: 1px solid var(--gold);
+        border-bottom: 1px solid var(--gold);
+        color: var(--green);
+        font:
+          700 14px Arial,
+          sans-serif;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .details {
+        margin: 0 auto 24px;
+        padding: 18px 10px;
+        background: #f3ecdc;
+        line-height: 1.65;
+      }
+      .details strong {
+        display: block;
+        color: var(--green);
+        font-size: 20px;
+      }
+      .details span {
+        font:
+          14px Arial,
+          sans-serif;
+        color: #55645b;
+      }
+      .rsvp {
+        display: inline-block;
+        background: var(--green);
+        color: #fff;
+        text-decoration: none;
+        padding: 15px 24px;
+        font:
+          700 15px Arial,
+          sans-serif;
+        letter-spacing: 0.03em;
+        transition:
+          background 0.2s,
+          transform 0.2s;
+      }
+      .rsvp:hover {
+        background: var(--red);
+        transform: translateY(-2px);
+      }
+      .foot {
+        margin: 23px 0 0;
+        color: #667369;
+        font:
+          12px/1.5 Arial,
+          sans-serif;
+      }
+      .ornament {
+        color: var(--gold);
+        margin-top: 22px;
+        letter-spacing: 0.4em;
+      }
+      #snow {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 2;
+      }
+      .music {
+        margin: 13px auto 0;
+        color: #667369;
+        font:
+          12px Arial,
+          sans-serif;
+      }
+      @media (max-width: 420px) {
+        .card {
+          padding: 38px 22px 32px;
+        }
+        .message {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="garland" aria-hidden="true"></div>
+      <img class="logo" src="vidanova-logo.jpg" alt="Logo de IPS Vidanova" />
+      <p class="eyebrow">IPS Vidanova te invita</p>
+      <h1>Novena<br />de Navidad</h1>
+      <p class="subtitle">Una tarde para compartir</p>
+      <div class="star" aria-hidden="true">✶</div>
+      <p class="day">Día 7 de la Novena</p>
+      <p class="message">
+        Con mucha alegría queremos encontrarnos para compartir la tradición, la
+        esperanza y el espíritu de la Navidad. ¡Nos encantará contar contigo!
+      </p>
+      <div class="details">
+        <strong>IPS Vidanova</strong
+        ><span>Te esperamos en la sede administrativa</span>
+      </div>
+      <a
+        class="rsvp"
+        href="https://wa.me/573128192528?text=Hola%2C%20confirmo%20mi%20asistencia%20al%20d%C3%ADa%207%20de%20la%20Novena%20de%20Navidad%20en%20IPS%20Vidanova.%20%C2%A1Gracias%20por%20la%20invitaci%C3%B3n!"
+        target="_blank"
+        rel="noopener"
+        >✉ Confirmar asistencia por WhatsApp</a
+      >
+      <p class="music" id="music-status"></p>
+      <p class="foot">
+        
+      </p>
+      <div class="ornament" aria-hidden="true">✦ · ✦ · ✦</div>
+    </main>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <audio
+      id="song"
+      src="Cinco%20Pa%20Las%20Doce.mp3"
+      autoplay
+      loop
+      preload="auto"
+    ></audio>
+    <script>
+      const song = document.getElementById("song"),
+        status = document.getElementById("music-status");
+      function playSong() {
+        song
+          .play()
+          .then(() => (status.textContent = "♪ Reproduciendo música navideña"))
+          .catch(
+            () =>
+              (status.textContent = "♪ Toca la página para activar la música"),
+          );
+      }
+      playSong();
+      document.addEventListener("pointerdown", playSong, { once: true });
+      document.addEventListener("keydown", playSong, { once: true });
+      const canvas = document.getElementById("snow"),
+        ctx = canvas.getContext("2d");
+      let w,
+        h,
+        flakes = [];
+      function resize() {
+        const dpr = Math.min(devicePixelRatio || 1, 2);
+        w = innerWidth;
+        h = innerHeight;
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        flakes = Array.from(
+          { length: Math.min(130, Math.ceil(w / 8)) },
+          () => ({
+            x: Math.random() * w,
+            y: Math.random() * h,
+            r: 1 + Math.random() * 3,
+            v: 0.6 + Math.random() * 1.5,
+            d: (Math.random() - 0.5) * 0.7,
+            a: 0.35 + Math.random() * 0.6,
+          }),
+        );
+      }
+      function fall() {
+        ctx.clearRect(0, 0, w, h);
+        for (const f of flakes) {
+          ctx.beginPath();
+          ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255,255,255,${f.a})`;
+          ctx.fill();
+          f.y += f.v;
+          f.x += f.d + Math.sin(f.y / 45) * 0.25;
+          if (f.y > h + 5) {
+            f.y = -5;
+            f.x = Math.random() * w;
+          }
+          if (f.x < -5) f.x = w + 5;
+          else if (f.x > w + 5) f.x = -5;
+        }
+        requestAnimationFrame(fall);
+      }
+      addEventListener("resize", resize);
+      resize();
+      fall();
+    </script>
+  </body>
+</html>
