@@ -11,12 +11,12 @@
     <title>Novena de Navidad · IPS Vidanova</title>
     <style>
       :root {
-        --green: #164f45;
-        --deep: #103c35;
-        --red: #a8453c;
-        --gold: #d6ae68;
-        --cream: #fffaf0;
-        --ink: #26352e;
+        --green: #0867a8;
+        --deep: #064b78;
+        --red: #d86f9c;
+        --gold: #e6a8c0;
+        --cream: #ffffff;
+        --ink: #263747;
       }
       * {
         box-sizing: border-box;
@@ -26,9 +26,9 @@
         min-height: 100vh;
         background: radial-gradient(
           ellipse at 50% 0%,
-          #376c5b 0,
-          #183f39 52%,
-          #102f2e 100%
+          #8bc9ec 0,
+          #357fae 52%,
+          #174b73 100%
         );
         color: var(--ink);
         font-family: Georgia, "Times New Roman", serif;
@@ -43,16 +43,22 @@
         padding: 48px 38px 40px;
         background: var(--cream);
         text-align: center;
-        border: 1px solid #e7d7b8;
-        box-shadow: 0 24px 70px #061d1b88;
+        border: 1px solid #e6b6cb;
+        box-shadow: 0 24px 70px #082b4988;
         overflow: hidden;
         z-index: 1;
+        border-radius: 28px;
+        transition: transform 0.35s ease, box-shadow 0.35s ease;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 30px 78px #082b4966;
       }
       .card:before,
       .card:after {
         content: "✦";
         position: absolute;
-        color: #d9bd85;
+        color: #e38bb0;
         font-size: 22px;
         top: 18px;
       }
@@ -70,9 +76,9 @@
         height: 12px;
         background: repeating-linear-gradient(
           110deg,
-          #a8453c 0 12px,
-          #d6ae68 12px 24px,
-          #164f45 24px 36px
+          #d86f9c 0 12px,
+          #ffffff 12px 24px,
+          #0867a8 24px 36px
         );
       }
       .eyebrow {
@@ -140,8 +146,15 @@
       .details {
         margin: 0 auto 24px;
         padding: 18px 10px;
-        background: #f3ecdc;
+        background: #fcecf3;
         line-height: 1.65;
+        border-radius: 18px;
+        transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+      }
+      .details:hover {
+        transform: translateY(-3px);
+        background: #f8e0eb;
+        box-shadow: 0 8px 20px #d86f9c22;
       }
       .details strong {
         display: block;
@@ -152,7 +165,7 @@
         font:
           14px Arial,
           sans-serif;
-        color: #55645b;
+        color: #4c6070;
       }
       .rsvp {
         display: inline-block;
@@ -166,15 +179,19 @@
         letter-spacing: 0.03em;
         transition:
           background 0.2s,
-          transform 0.2s;
+          transform 0.2s,
+          box-shadow 0.2s;
+        border-radius: 999px;
+        box-shadow: 0 7px 16px #0867a833;
       }
       .rsvp:hover {
-        background: var(--red);
-        transform: translateY(-2px);
+        background: #c95688;
+        transform: translateY(-3px) scale(1.02);
+        box-shadow: 0 11px 22px #0867a844;
       }
       .foot {
         margin: 23px 0 0;
-        color: #667369;
+        color: #557184;
         font:
           12px/1.5 Arial,
           sans-serif;
@@ -206,6 +223,9 @@
         .message {
           font-size: 16px;
         }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { transition-duration: 0.01ms !important; }
       }
     </style>
   </head>
